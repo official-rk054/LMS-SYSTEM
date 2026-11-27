@@ -183,3 +183,4 @@ The platform is strictly segmented into 3 dedicated areas accessible via a unifi
 
 ## 📄 License
 This project is developed for educational and campus placement acceleration purposes.
+G4XXHXP
